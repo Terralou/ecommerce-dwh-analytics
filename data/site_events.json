@@ -1,1 +1,13 @@
+[
+  {"event_id": "ev-001", "event_date": "2026-12-01", "session": {"user_id": 501, "device": "mobile"}, "product_id": 101, "event_type": "view"},
+  {"event_id": "ev-002", "event_date": "2026-12-01", "session": {"user_id": 501, "device": "mobile"}, "product_id": 101, "event_type": "add_to_cart"},
+  {"event_id": "ev-003", "event_date": "2026-12-01", "session": {"user_id": 502, "device": "desktop"}, "product_id": 102, "event_type": "view"},
+  {"event_id": "ev-004", "event_date": "2026-12-01", "session": {"user_id": 502, "device": "desktop"}, "product_id": 102, "event_type": "add_to_cart"},
+  {"event_id": "ev-005", "event_date": "2026-12-01", "session": {"user_id": 503, "device": "mobile"}, "product_id": 105, "event_type": "view"},
+  {"event_id": "ev-006", "event_date": "2026-12-02", "session": {"user_id": 504, "device": "desktop"}, "product_id": 104, "event_type": "view"},
+  {"event_id": "ev-007", "event_date": "2026-12-02", "session": {"user_id": 504, "device": "desktop"}, "product_id": 104, "event_type": "add_to_cart"},
+  {"event_id": "ev-008", "event_date": "2026-12-02", "session": {"user_id": 501, "device": "mobile"}, "product_id": 106, "event_type": "view"},
+  {"event_id": "ev-009", "event_date": "2026-12-02", "session": {"user_id": 505, "device": "mobile"}, "product_id": 107, "event_type": "view"},
+  {"event_id": "ev-010", "event_date": "2026-12-02", "session": {"user_id": 506, "device": "desktop"}, "product_id": 101, "event_type": "view"}
+]
 
